@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Pastikan kita berada di direktori yang benar
+cd "$(dirname "$0")"
+
+# Jalankan server menggunakan interpreter Python dari virtual environment
+./venv/bin/python server.py
